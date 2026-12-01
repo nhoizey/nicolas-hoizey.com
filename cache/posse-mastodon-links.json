@@ -6467,5 +6467,40 @@
       "https://mamot.fr/users/nhoizey/statuses/117551367528836575"
     ],
     "lastTootTimestamp": 1793691521242
+  },
+  "https://nicolas-hoizey.com/links/2026/12/01/l-addiction-aux-fourchettes/": {
+    "id": "https://nicolas-hoizey.com/links/2026/12/01/l-addiction-aux-fourchettes/",
+    "url": "https://nicolas-hoizey.com/links/2026/12/01/l-addiction-aux-fourchettes/",
+    "lang": "fr",
+    "title": "“L&#39;addiction aux fourchettes”",
+    "date_published": "2026-12-01T10:20:24Z",
+    "content_text": "“L'addiction aux fourchettes” by @boostmarks@hachyderm.io\n\n🔗 https://boris.schapira.dev/notes/2026-10-addiction-aux-fourchettes/\n\n> Quand on passe 45 minutes sans s’en rendre compte à regarder des vidéos absurdes en boucle, ce n’est pas un manque mystérieux de volonté face à un rectangle noir : c’est le résultat d’équipes entières d’ingénieurs, et de designers payés très cher pour exploiter nos biais cognitifs.\n\n#society\n\n⚓️ https://nicolas-hoizey.com/links/2026/12/01/l-addiction-aux-fourchettes/",
+    "attachments": [
+      {
+        "url": "https://image.thum.io/get/width/1200/crop/800/noanimate/https://boris.schapira.dev/notes/2026-10-addiction-aux-fourchettes/",
+        "mime_type": "image/png",
+        "title": "Screenshot of L&#39;addiction aux fourchettes"
+      }
+    ],
+    "toots": []
+  },
+  "https://nicolas-hoizey.com/links/2026/11/26/where-we-re-going-we-don-t-need-chatbots/": {
+    "id": "https://nicolas-hoizey.com/links/2026/11/26/where-we-re-going-we-don-t-need-chatbots/",
+    "url": "https://nicolas-hoizey.com/links/2026/11/26/where-we-re-going-we-don-t-need-chatbots/",
+    "lang": "en",
+    "title": "“Where we’re going, we don’t need chatbots”",
+    "date_published": "2026-11-26T16:52:48Z",
+    "content_text": "“Where we’re going, we don’t need chatbots” by @db@social.lol\n\n🔗 https://dbushell.com/2026/11/19/we-dont-need-chatbots/\n\n> You spend a poignant hour listening to the synthesised voice of Donald Trump read the Grokipedia page for 9/11. Somewhat skeptical of the source, you start a deep research chatbot to corroborate the facts. Your research chatbot cannot find any information for November 9th and writes its conclusion to dev/null. As you reach the memorial, chatbot Trump reaches the…\n\n#AI\n\n⚓️ https://nicolas-hoizey.com/links/2026/11/26/where-we-re-going-we-don-t-need-chatbots/",
+    "attachments": [
+      {
+        "url": "https://image.thum.io/get/width/1200/crop/800/noanimate/https://dbushell.com/2026/11/19/we-dont-need-chatbots/",
+        "mime_type": "image/png",
+        "title": "Screenshot of Where we’re going, we don’t need chatbots"
+      }
+    ],
+    "toots": [
+      "https://mamot.fr/users/nhoizey/statuses/117711346492497581"
+    ],
+    "lastTootTimestamp": 1796132606473
   }
 }
