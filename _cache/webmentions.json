@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-11-03T12:03:02.326Z",
+  "lastFetched": "2026-12-01T18:03:51.987Z",
   "webmentions": [
     {
       "type": "entry",
@@ -198360,6 +198360,72 @@
       "wm-target": "https://nicolas-hoizey.com/links/2026/11/02/our-css-isn-t-opinionated-enough/",
       "wm-protocol": "webmention",
       "like-of": "https://nicolas-hoizey.com/links/2026/11/02/our-css-isn-t-opinionated-enough/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Nicolas Hoizey",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/68e6f1617572bd4c2158727e6c1693ec1d0ab76e3f29f51d93c5895ee2c8e6b0.jpg",
+        "url": "https://mamot.fr/@nhoizey"
+      },
+      "url": "https://mamot.fr/@nhoizey/117711375114002375",
+      "published": "2026-12-01T13:50:43+00:00",
+      "published_ts": 1796133043,
+      "wm-received": "2026-12-01T13:53:22Z",
+      "wm-id": 2059297,
+      "wm-source": "https://brid.gy/comment/mastodon/@nhoizey@mamot.fr/117711346492497581/117711375114002375",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/11/26/where-we-re-going-we-don-t-need-chatbots/",
+      "wm-protocol": "webmention",
+      "content": {
+        "content-type": "text/html",
+        "value": "<p>Yet another failed screenshot… 🫤</p>\n  <a class=\"u-mention\" href=\"https://dbushell.com/2026/11/19/we-dont-need-chatbots/\"></a>",
+        "html": "Yet another failed screenshot… 🫤",
+        "text": "Yet another failed screenshot… 🫤"
+      },
+      "in-reply-to": "https://nicolas-hoizey.com/links/2026/11/26/where-we-re-going-we-don-t-need-chatbots/",
+      "wm-property": "in-reply-to",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Striding Tech",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/0377ed9668af92865d1a678bcfbac92d617f9f1b1ba935b8027c659283a26362.png",
+        "url": "https://mastodon.social/@stridingtech"
+      },
+      "url": "https://mamot.fr/@nhoizey/117711346492497581#favorited-by-117650033278852416",
+      "published": "2026-12-01T13:53:22Z",
+      "published_ts": null,
+      "wm-received": "2026-12-01T13:53:22Z",
+      "wm-id": 2059296,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117711346492497581/117650033278852416",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/11/26/where-we-re-going-we-don-t-need-chatbots/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.com/links/2026/11/26/where-we-re-going-we-don-t-need-chatbots/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "David Bushell 🫪",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/d107ed5b3aff7209af18490060668f06cdb6e057a2aa5bf089eba26e51df435f.png",
+        "url": "https://social.lol/@db"
+      },
+      "url": "https://mamot.fr/@nhoizey/117711346492497581#favorited-by-114405525388550358",
+      "published": "2026-12-01T14:24:29Z",
+      "published_ts": null,
+      "wm-received": "2026-12-01T14:24:29Z",
+      "wm-id": 2059307,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117711346492497581/114405525388550358",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/11/26/where-we-re-going-we-don-t-need-chatbots/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.com/links/2026/11/26/where-we-re-going-we-don-t-need-chatbots/",
       "wm-property": "like-of",
       "wm-private": false
     }
