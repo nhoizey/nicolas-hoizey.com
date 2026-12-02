@@ -38,10 +38,10 @@ jobs:
 
     steps:
       - name: Checkout the project
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Select Node.js version
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v7
         with:
           node-version-file: '.nvmrc'
 
@@ -54,7 +54,7 @@ jobs:
         run: npm run webmention >> $GITHUB_STEP_SUMMARY
 
       - name: Create Pull Request
-        uses: peter-evans/create-pull-request@v3
+        uses: peter-evans/create-pull-request@v8
         with:
           token: ${{ secrets.PAT }}
           branch: webmentions

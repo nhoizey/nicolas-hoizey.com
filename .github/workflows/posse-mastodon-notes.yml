@@ -19,7 +19,7 @@ jobs:
 
     steps:
       - name: Checkout 📥
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           token: ${{ secrets.PAT }}
       - name: POSSE ${{ env.TYPE }} to Mastodon 🦣
@@ -36,4 +36,4 @@ jobs:
         run: git pull
 
       - name: Commit and push 📤
-        uses: stefanzweifel/git-auto-commit-action@v5
+        uses: stefanzweifel/git-auto-commit-action@v7
