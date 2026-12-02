@@ -1,9 +1,10 @@
 name: '🖋 → 🐘 POSSE articles to Mastodon'
 on:
   schedule:
-    # https://crontab.guru/#53_6/4_*_*_*
-    # At minute 53 past every 4th hour from 8 through 23. (GMT+2)
-    - cron: '53 6/4 * * *'
+    # https://crontab.guru/#54_18_*_*_*
+    # At 18:54 (GMT+2)
+    # - cron: '54 18 * * *'
+    #   timezone: 'Europe/Paris'
   workflow_dispatch:
 
 env:

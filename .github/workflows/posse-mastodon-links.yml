@@ -1,9 +1,10 @@
 name: '🔗 → 🐘 POSSE links to Mastodon'
 on:
   schedule:
-    # https://crontab.guru/#37_7/3_*_*_*
-    # At minute 37 past every 3rd hour from 9 through 23. (GMT+2)
-    - cron: '37 7/3 * * *'
+    # https://crontab.guru/#54_8/5_*_*_*
+    # At minute 54 past every 5rd hour from 8 through 23
+    - cron: '54 8/5 * * *'
+      timezone: 'Europe/Paris'
   workflow_dispatch:
 
 env:

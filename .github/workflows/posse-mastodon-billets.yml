@@ -4,6 +4,7 @@ on:
   # https://crontab.guru/#18_7/3_*_*_*
   # At minute 18 past every 3rd hour from 9 through 23. (GMT+2)
   # - cron: "18 7/3 * * *"
+  #   timezone: 'Europe/Paris'
   workflow_dispatch:
 
 env:

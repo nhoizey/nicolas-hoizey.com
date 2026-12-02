@@ -4,6 +4,7 @@ on:
   schedule:
     # https://crontab.guru/#0_8_*_*_1
     - cron: '0 8 * * 1'
+      timezone: 'Europe/Paris'
   workflow_dispatch:
 
 concurrency:

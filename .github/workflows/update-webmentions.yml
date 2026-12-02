@@ -4,6 +4,7 @@ on:
     # Runs at minute 0 past every 6th hour from 0 through 23.
     # https://crontab.guru/#0_0/6_*_*_*
     - cron: '0 0/6 * * *'
+      timezone: 'Europe/Paris'
   workflow_dispatch:
 
 concurrency:
