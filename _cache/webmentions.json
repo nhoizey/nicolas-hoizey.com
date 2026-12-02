@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-01T18:03:51.987Z",
+  "lastFetched": "2026-12-02T00:06:46.089Z",
   "webmentions": [
     {
       "type": "entry",
@@ -198427,6 +198427,66 @@
       "wm-protocol": "webmention",
       "like-of": "https://nicolas-hoizey.com/links/2026/11/26/where-we-re-going-we-don-t-need-chatbots/",
       "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "IlEstBeauMonPouet",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/da5e9d8de3c8a0e345ffa906105dfd37317b630669534945ec7a7fb81a297f95.png",
+        "url": "https://pouet.chapril.org/@bartounet"
+      },
+      "url": "https://mamot.fr/@nhoizey/117712756213023849#reblogged-by-116136857858793139",
+      "published": "2026-12-01T20:11:44Z",
+      "published_ts": null,
+      "wm-received": "2026-12-01T20:11:44Z",
+      "wm-id": 2059394,
+      "wm-source": "https://brid.gy/repost/mastodon/@nhoizey@mamot.fr/117712756213023849/116136857858793139",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/01/l-addiction-aux-fourchettes/",
+      "wm-protocol": "webmention",
+      "repost-of": "https://nicolas-hoizey.com/links/2026/12/01/l-addiction-aux-fourchettes/",
+      "wm-property": "repost-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Fabrice Gangler",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/08fc2606b5e9f3b0d5f9a8d672f743c29cc5e3ae002aa8371ee1930a76394b28.jpg",
+        "url": "https://mastodon.social/@dzc34"
+      },
+      "url": "https://mamot.fr/@nhoizey/117712756213023849#favorited-by-109252563886728795",
+      "published": "2026-12-01T21:18:53Z",
+      "published_ts": null,
+      "wm-received": "2026-12-01T21:18:53Z",
+      "wm-id": 2059409,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117712756213023849/109252563886728795",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/01/l-addiction-aux-fourchettes/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.com/links/2026/12/01/l-addiction-aux-fourchettes/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Fabrice Gangler",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/08fc2606b5e9f3b0d5f9a8d672f743c29cc5e3ae002aa8371ee1930a76394b28.jpg",
+        "url": "https://mastodon.social/@dzc34"
+      },
+      "url": "https://mamot.fr/@nhoizey/117712756213023849#reblogged-by-109252563886728795",
+      "published": "2026-12-01T21:18:54Z",
+      "published_ts": null,
+      "wm-received": "2026-12-01T21:18:54Z",
+      "wm-id": 2059410,
+      "wm-source": "https://brid.gy/repost/mastodon/@nhoizey@mamot.fr/117712756213023849/109252563886728795",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/01/l-addiction-aux-fourchettes/",
+      "wm-protocol": "webmention",
+      "repost-of": "https://nicolas-hoizey.com/links/2026/12/01/l-addiction-aux-fourchettes/",
+      "wm-property": "repost-of",
       "wm-private": false
     }
   ]
