@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-02T00:06:46.089Z",
+  "lastFetched": "2026-12-02T11:06:31.581Z",
   "webmentions": [
     {
       "type": "entry",
@@ -198483,6 +198483,26 @@
       "wm-received": "2026-12-01T21:18:54Z",
       "wm-id": 2059410,
       "wm-source": "https://brid.gy/repost/mastodon/@nhoizey@mamot.fr/117712756213023849/109252563886728795",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/01/l-addiction-aux-fourchettes/",
+      "wm-protocol": "webmention",
+      "repost-of": "https://nicolas-hoizey.com/links/2026/12/01/l-addiction-aux-fourchettes/",
+      "wm-property": "repost-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Frédéric Hardy",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/0cbf1ea4117b124d571b69807121ed04de45a2054a7bc11e38d210317b4cfe45.png",
+        "url": "https://pouet.chapril.org/@mageekguy"
+      },
+      "url": "https://mamot.fr/@nhoizey/117712756213023849#reblogged-by-109244819218580287",
+      "published": "2026-12-02T08:29:25Z",
+      "published_ts": null,
+      "wm-received": "2026-12-02T08:29:25Z",
+      "wm-id": 2059523,
+      "wm-source": "https://brid.gy/repost/mastodon/@nhoizey@mamot.fr/117712756213023849/109244819218580287",
       "wm-target": "https://nicolas-hoizey.com/links/2026/12/01/l-addiction-aux-fourchettes/",
       "wm-protocol": "webmention",
       "repost-of": "https://nicolas-hoizey.com/links/2026/12/01/l-addiction-aux-fourchettes/",
