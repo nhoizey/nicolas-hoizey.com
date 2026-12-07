@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-02T11:06:31.581Z",
+  "lastFetched": "2026-12-07T17:04:23.190Z",
   "webmentions": [
     {
       "type": "entry",
@@ -198506,6 +198506,86 @@
       "wm-target": "https://nicolas-hoizey.com/links/2026/12/01/l-addiction-aux-fourchettes/",
       "wm-protocol": "webmention",
       "repost-of": "https://nicolas-hoizey.com/links/2026/12/01/l-addiction-aux-fourchettes/",
+      "wm-property": "repost-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Patrick H. Lauke",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/71467e7fc6cb595b66835765e7e269ec1e43784f5ebb77d98fa0dc3a3ab1fc76.jpg",
+        "url": "https://mastodon.social/@patrick_h_lauke"
+      },
+      "url": "https://mamot.fr/@nhoizey/117745138687848034#reblogged-by-109286202444729132",
+      "published": "2026-12-07T13:15:37Z",
+      "published_ts": null,
+      "wm-received": "2026-12-07T13:15:37Z",
+      "wm-id": 2061686,
+      "wm-source": "https://brid.gy/repost/mastodon/@nhoizey@mamot.fr/117745138687848034/109286202444729132",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/07/the-last-human-release-of-sqlite/",
+      "wm-protocol": "webmention",
+      "repost-of": "https://nicolas-hoizey.com/links/2026/12/07/the-last-human-release-of-sqlite/",
+      "wm-property": "repost-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "0gust1",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/b66213780db91e0aa26d2ac18710e30361466a19a9e917e0f24ee67fbe6ad041.png",
+        "url": "https://merveilles.town/@0gust1"
+      },
+      "url": "https://mamot.fr/@nhoizey/117745138687848034#favorited-by-163764",
+      "published": "2026-12-07T13:15:37Z",
+      "published_ts": null,
+      "wm-received": "2026-12-07T13:15:37Z",
+      "wm-id": 2061685,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117745138687848034/163764",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/07/the-last-human-release-of-sqlite/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.com/links/2026/12/07/the-last-human-release-of-sqlite/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "jacek",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/acaaa244e4a9e2273363b6a294bbdab2cce03994aa93e87fe5b15064c726909d.jpg",
+        "url": "https://pixelfed.social/flaps015"
+      },
+      "url": "https://mamot.fr/@nhoizey/117745138687848034#favorited-by-114891269374305316",
+      "published": "2026-12-07T14:39:31Z",
+      "published_ts": null,
+      "wm-received": "2026-12-07T14:39:31Z",
+      "wm-id": 2061734,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117745138687848034/114891269374305316",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/07/the-last-human-release-of-sqlite/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.com/links/2026/12/07/the-last-human-release-of-sqlite/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Robbert Broersma",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/2cb4637ba1a591165b23376102b317806e1d2d613321d0b2e8ea3bbebd2561e0.png",
+        "url": "https://mastodon.social/@robbert"
+      },
+      "url": "https://mamot.fr/@nhoizey/117745138687848034#reblogged-by-109348422591459064",
+      "published": "2026-12-07T17:02:03Z",
+      "published_ts": null,
+      "wm-received": "2026-12-07T17:02:03Z",
+      "wm-id": 2061850,
+      "wm-source": "https://brid.gy/repost/mastodon/@nhoizey@mamot.fr/117745138687848034/109348422591459064",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/07/the-last-human-release-of-sqlite/",
+      "wm-protocol": "webmention",
+      "repost-of": "https://nicolas-hoizey.com/links/2026/12/07/the-last-human-release-of-sqlite/",
       "wm-property": "repost-of",
       "wm-private": false
     }
