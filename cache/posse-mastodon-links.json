@@ -6505,5 +6505,40 @@
       "https://mamot.fr/users/nhoizey/statuses/117711346492497581"
     ],
     "lastTootTimestamp": 1796132606473
+  },
+  "https://nicolas-hoizey.com/links/2026/12/07/the-last-human-release-of-sqlite/": {
+    "id": "https://nicolas-hoizey.com/links/2026/12/07/the-last-human-release-of-sqlite/",
+    "url": "https://nicolas-hoizey.com/links/2026/12/07/the-last-human-release-of-sqlite/",
+    "lang": "en",
+    "title": "“The Last Human Release of SQLite”",
+    "date_published": "2026-12-07T09:14:19Z",
+    "content_text": "“The Last Human Release of SQLite” by Bruce Li\n\n🔗 https://hackernoon.com/the-last-human-release-of-sqlite\n\n> If a machine ever does write a better SQLite, it will have learned from somewhere. For twenty-five years the code, the tests, the documentation and the reasoning behind each decision have been public, free to anyone, owned by no one. Knowledge given away has a way of compounding, the way the printing press compounded what people knew. It may turn out that…\n\n#SQLite #openSource #IA\n\n⚓️ https://nicolas-hoizey.com/links/2026/12/07/the-last-human-release-of-sqlite/",
+    "attachments": [
+      {
+        "url": "https://image.thum.io/get/width/1200/crop/800/noanimate/https://hackernoon.com/the-last-human-release-of-sqlite",
+        "mime_type": "image/png",
+        "title": "Screenshot of The Last Human Release of SQLite"
+      }
+    ],
+    "toots": [
+      "https://mamot.fr/users/nhoizey/statuses/117745138687848034"
+    ],
+    "lastTootTimestamp": 1796648234455
+  },
+  "https://nicolas-hoizey.com/links/2026/12/07/anchored-auto-layout-layout-by-relationship/": {
+    "id": "https://nicolas-hoizey.com/links/2026/12/07/anchored-auto-layout-layout-by-relationship/",
+    "url": "https://nicolas-hoizey.com/links/2026/12/07/anchored-auto-layout-layout-by-relationship/",
+    "lang": "en",
+    "title": "“Anchored Auto Layout — layout by relationship”",
+    "date_published": "2026-12-07T08:42:05Z",
+    "content_text": "“Anchored Auto Layout — layout by relationship” by @argyleink@front-end.social\n\n🔗 https://anchored-auto-layout.netlify.app/\n\n> Put this below that. Flip it when it hits the edge. Size it from its anchor. CSS anchor positioning, written as HTML attributes. No JavaScript.\n\nNot yet supported in every browser, but close.\n\n#CSS\n\n⚓️ https://nicolas-hoizey.com/links/2026/12/07/anchored-auto-layout-layout-by-relationship/",
+    "attachments": [
+      {
+        "url": "https://image.thum.io/get/width/1200/crop/800/noanimate/https://anchored-auto-layout.netlify.app/",
+        "mime_type": "image/png",
+        "title": "Screenshot of Anchored Auto Layout — layout by relationship"
+      }
+    ],
+    "toots": []
   }
 }
