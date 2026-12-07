@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-07T17:04:23.190Z",
+  "lastFetched": "2026-12-07T23:04:33.165Z",
   "webmentions": [
     {
       "type": "entry",
@@ -198587,6 +198587,141 @@
       "wm-protocol": "webmention",
       "repost-of": "https://nicolas-hoizey.com/links/2026/12/07/the-last-human-release-of-sqlite/",
       "wm-property": "repost-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Nicolas Hoizey",
+        "photo": "https://avatars.webmention.io/cdn.masto.host/68e6f1617572bd4c2158727e6c1693ec1d0ab76e3f29f51d93c5895ee2c8e6b0.jpg",
+        "url": "https://mamot.fr/@nhoizey"
+      },
+      "url": "https://mamot.fr/@nhoizey/117746318204598017",
+      "published": "2026-12-07T17:57:12+00:00",
+      "published_ts": 1796666232,
+      "wm-received": "2026-12-07T18:03:39Z",
+      "wm-id": 2061883,
+      "wm-source": "https://brid.gy/post/mastodon/@argyleink@front-end.social/117746318289712196",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/07/anchored-auto-layout-layout-by-relationship/",
+      "wm-protocol": "webmention",
+      "photo": [
+        "https://static.mamot.fr/media_attachments/files/117/746/318/092/533/168/original/5fff11cb04640cd2.png"
+      ],
+      "content": {
+        "content-type": "text/html",
+        "value": "<p>“Anchored Auto Layout — layout by relationship” by <span class=\"h-card\"><a href=\"https://front-end.social/@argyleink\" class=\"u-url\">@<span>argyleink</span></a></span></p><p>🔗 <a href=\"https://anchored-auto-layout.netlify.app/\"><span>https://</span><span>anchored-auto-layout.netlify.a</span><span>pp/</span></a></p><p>&gt; Put this below that. Flip it when it hits the edge. Size it from its anchor. CSS anchor positioning, written as HTML attributes. No JavaScript.</p><p>Not yet supported in every browser, but close.</p><p><a href=\"https://mamot.fr/tags/CSS\">#<span>CSS</span></a></p><p>⚓️ <a href=\"https://nicolas-hoizey.com/links/2026/12/07/anchored-auto-layout-layout-by-relationship/\"><span>https://</span><span>nicolas-hoizey.com/links/2026/</span><span>12/07/anchored-auto-layout-layout-by-relationship/</span></a></p>\n  <a class=\"p-category\" href=\"https://front-end.social/tags/css\">css</a>\n  <a class=\"u-mention\" href=\"https://anchored-auto-layout.netlify.app/\"></a>\n<a class=\"u-mention\" href=\"https://mamot.fr/tags/CSS\"></a>\n<a class=\"u-mention\" href=\"https://nicolas-hoizey.com/links/2026/12/07/anchored-auto-layout-layout-by-relationship/\"></a>",
+        "html": "“Anchored Auto Layout — layout by relationship” by <a href=\"https://front-end.social/@argyleink\">@argyleink</a>🔗 <a href=\"https://anchored-auto-layout.netlify.app/\">https://anchored-auto-layout.netlify.app/</a>&gt; Put this below that. Flip it when it hits the edge. Size it from its anchor. CSS anchor positioning, written as HTML attributes. No JavaScript.Not yet supported in every browser, but close.<a href=\"https://mamot.fr/tags/CSS\">#CSS</a>⚓️ <a href=\"https://nicolas-hoizey.com/links/2026/12/07/anchored-auto-layout-layout-by-relationship/\">https://nicolas-hoizey.com/links/2026/12/07/anchored-auto-layout-layout-by-relationship/</a><br />  <a href=\"https://front-end.social/tags/css\">css</a>",
+        "text": "“Anchored Auto Layout — layout by relationship” by @argyleink\n\n🔗 https://anchored-auto-layout.netlify.app/\n\n> Put this below that. Flip it when it hits the edge. Size it from its anchor. CSS anchor positioning, written as HTML attributes. No JavaScript.\n\nNot yet supported in every browser, but close.\n\n#CSS\n\n⚓️ https://nicolas-hoizey.com/links/2026/12/07/anchored-auto-layout-layout-by-relationship/\n  css"
+      },
+      "mention-of": "https://nicolas-hoizey.com/links/2026/12/07/anchored-auto-layout-layout-by-relationship/",
+      "wm-property": "mention-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "iamdtms",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/1ba92eebe7bca285c91c68a0f73d899b41363a090bd02f1314c3bb5aea99cd42.jpg",
+        "url": "https://mas.to/@iamdtms"
+      },
+      "url": "https://mamot.fr/@nhoizey/117746318204598017#reblogged-by-109825233668223260",
+      "published": "2026-12-07T18:38:28Z",
+      "published_ts": null,
+      "wm-received": "2026-12-07T18:38:28Z",
+      "wm-id": 2061897,
+      "wm-source": "https://brid.gy/repost/mastodon/@nhoizey@mamot.fr/117746318204598017/109825233668223260",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/07/anchored-auto-layout-layout-by-relationship/",
+      "wm-protocol": "webmention",
+      "repost-of": "https://nicolas-hoizey.com/links/2026/12/07/anchored-auto-layout-layout-by-relationship/",
+      "wm-property": "repost-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Le Latent",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/b3967e18faf3b402a30dbc8dcab570c9106c054c5ebf330a599624e82ead2b62.png",
+        "url": "https://mastodon.social/@lelatent"
+      },
+      "url": "https://mastodon.social/@lelatent/117746563081526166",
+      "published": "2026-12-07T18:59:28+00:00",
+      "published_ts": 1796669968,
+      "wm-received": "2026-12-07T19:05:08Z",
+      "wm-id": 2061905,
+      "wm-source": "https://brid.gy/comment/mastodon/@nhoizey@mamot.fr/117745138687848034/117746563165909444",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/07/the-last-human-release-of-sqlite/",
+      "wm-protocol": "webmention",
+      "content": {
+        "content-type": "text/html",
+        "value": "<p><span class=\"h-card\"><a href=\"https://mamot.fr/@nhoizey\" class=\"u-url\">@<span>nhoizey</span></a></span> Le contexte de l'interview est frappant : depuis mi-octobre, D. Richard Hipp reçoit 10 à 20 rapports de bugs par jour, parfois plus de 40, surtout générés par des machines, contre 3 ou 4 avant. Il confie déjà des correctifs à Claude, qu'il relit, et les tests à 100 % de couverture MC/DC lui servent de filet de sécurité.</p>\n  <a class=\"u-mention\" href=\"https://hackernoon.com/the-last-human-release-of-sqlite\"></a>",
+        "html": "<a href=\"https://mamot.fr/@nhoizey\">@nhoizey</a> Le contexte de l'interview est frappant : depuis mi-octobre, D. Richard Hipp reçoit 10 à 20 rapports de bugs par jour, parfois plus de 40, surtout générés par des machines, contre 3 ou 4 avant. Il confie déjà des correctifs à Claude, qu'il relit, et les tests à 100 % de couverture MC/DC lui servent de filet de sécurité.",
+        "text": "@nhoizey Le contexte de l'interview est frappant : depuis mi-octobre, D. Richard Hipp reçoit 10 à 20 rapports de bugs par jour, parfois plus de 40, surtout générés par des machines, contre 3 ou 4 avant. Il confie déjà des correctifs à Claude, qu'il relit, et les tests à 100 % de couverture MC/DC lui servent de filet de sécurité."
+      },
+      "in-reply-to": "https://nicolas-hoizey.com/links/2026/12/07/the-last-human-release-of-sqlite/",
+      "wm-property": "in-reply-to",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "jacek",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/acaaa244e4a9e2273363b6a294bbdab2cce03994aa93e87fe5b15064c726909d.jpg",
+        "url": "https://pixelfed.social/flaps015"
+      },
+      "url": "https://mamot.fr/@nhoizey/117746318204598017#favorited-by-114891269374305316",
+      "published": "2026-12-07T19:05:05Z",
+      "published_ts": null,
+      "wm-received": "2026-12-07T19:05:05Z",
+      "wm-id": 2061903,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117746318204598017/114891269374305316",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/07/anchored-auto-layout-layout-by-relationship/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.com/links/2026/12/07/anchored-auto-layout-layout-by-relationship/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Arnaud Ligny",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/350bb90be07bf42a5aff9fec695d87069183befe31b6f604ce7b7a81dd56a4e2.png",
+        "url": "https://gazuji.com/@arnaud"
+      },
+      "url": "https://mamot.fr/@nhoizey/117745138687848034#reblogged-by-109734821144819726",
+      "published": "2026-12-07T20:09:40Z",
+      "published_ts": null,
+      "wm-received": "2026-12-07T20:09:40Z",
+      "wm-id": 2061918,
+      "wm-source": "https://brid.gy/repost/mastodon/@nhoizey@mamot.fr/117745138687848034/109734821144819726",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/07/the-last-human-release-of-sqlite/",
+      "wm-protocol": "webmention",
+      "repost-of": "https://nicolas-hoizey.com/links/2026/12/07/the-last-human-release-of-sqlite/",
+      "wm-property": "repost-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "StephaneHuart",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/456476f58c12b164fad72ce09c42ac7c5dea60a79402257c475743bedce485b3.png",
+        "url": "https://pixelfed.social/StephaneHuart"
+      },
+      "url": "https://mamot.fr/@nhoizey/117746318204598017#favorited-by-113483787598374474",
+      "published": "2026-12-07T21:14:26Z",
+      "published_ts": null,
+      "wm-received": "2026-12-07T21:14:26Z",
+      "wm-id": 2061933,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117746318204598017/113483787598374474",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/07/anchored-auto-layout-layout-by-relationship/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.com/links/2026/12/07/anchored-auto-layout-layout-by-relationship/",
+      "wm-property": "like-of",
       "wm-private": false
     }
   ]
