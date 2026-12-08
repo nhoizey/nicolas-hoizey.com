@@ -6543,5 +6543,24 @@
       "https://mamot.fr/users/nhoizey/statuses/117746318204598017"
     ],
     "lastTootTimestamp": 1796666232493
+  },
+  "https://nicolas-hoizey.com/links/2026/12/08/what-does-imax-mean/": {
+    "id": "https://nicolas-hoizey.com/links/2026/12/08/what-does-imax-mean/",
+    "url": "https://nicolas-hoizey.com/links/2026/12/08/what-does-imax-mean/",
+    "lang": "en",
+    "title": "“What Does “IMAX” Mean?”",
+    "date_published": "2026-12-08T09:16:48Z",
+    "content_text": "“What Does “IMAX” Mean?” by @tvaziri@mastodon.social\n\n🔗 https://fxrant.blogspot.com/2026/04/what-does-imax-mean.html\n\n> We’ve all heard about movies filmed in IMAX, or heard in movie trailers “see it in IMAX” and then looked at a series of confusing diagrams depicting various aspect ratios and theater screen sizes (typically made by fans). But do you know exactly what “IMAX” means?\n\nAlmost nothing, nowadays… 🤷‍♂️\n\n#IMAX #movie #cinema\n\n⚓️ https://nicolas-hoizey.com/links/2026/12/08/what-does-imax-mean/",
+    "attachments": [
+      {
+        "url": "https://image.thum.io/get/width/1200/crop/800/noanimate/https://fxrant.blogspot.com/2026/04/what-does-imax-mean.html",
+        "mime_type": "image/png",
+        "title": "Screenshot of What Does “IMAX” Mean?"
+      }
+    ],
+    "toots": [
+      "https://mamot.fr/users/nhoizey/statuses/117750801507704142"
+    ],
+    "lastTootTimestamp": 1796734642253
   }
 }
