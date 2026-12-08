@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-08T17:04:25.898Z",
+  "lastFetched": "2026-12-08T23:04:08.640Z",
   "webmentions": [
     {
       "type": "entry",
@@ -198738,6 +198738,115 @@
       "wm-received": "2026-12-08T13:21:00Z",
       "wm-id": 2062135,
       "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117750801507704142/163764",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/08/what-does-imax-mean/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.com/links/2026/12/08/what-does-imax-mean/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Nicolas Hoizey",
+        "photo": "https://avatars.webmention.io/s3.eu-central-003.backblazeb2.com/68e6f1617572bd4c2158727e6c1693ec1d0ab76e3f29f51d93c5895ee2c8e6b0.jpg",
+        "url": "https://mamot.fr/@nhoizey"
+      },
+      "url": "https://mamot.fr/@nhoizey/117751983137221095",
+      "published": "2026-12-08T17:57:52+00:00",
+      "published_ts": 1796752672,
+      "wm-received": "2026-12-08T18:18:16Z",
+      "wm-id": 2062236,
+      "wm-source": "https://brid.gy/post/mastodon/@brennan@social.lol/117751983204961949",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/08/can-you-ethically-return-to-x/",
+      "wm-protocol": "webmention",
+      "photo": [
+        "https://static.mamot.fr/media_attachments/files/117/751/983/042/470/538/original/2b2bb47ca7eeeaa3.png"
+      ],
+      "content": {
+        "content-type": "text/html",
+        "value": "<p>“Can You Ethically Return to X?” by <span class=\"h-card\"><a href=\"https://social.lol/@brennan\" class=\"u-url\">@<span>brennan</span></a></span></p><p>🔗 <a href=\"https://brennan.day/can-you-ethically-return-to-x/\"><span>https://</span><span>brennan.day/can-you-ethically-</span><span>return-to-x/</span></a></p><p>No, of course.</p><p>&gt; It's fairly clear when you read people announcing their returns to the platforms that they are performing apologetics—there is an effort to be made to justify the decision, and how this act isn't immoral or supporting the detestable people in charge. But it is. This is an inescapable fact. Using X legitimizes the people in charge, and the hate…</p><p><a href=\"https://mamot.fr/tags/Twitter\">#<span>Twitter</span></a></p><p>⚓️ <a href=\"https://nicolas-hoizey.com/links/2026/12/08/can-you-ethically-return-to-x/\"><span>https://</span><span>nicolas-hoizey.com/links/2026/</span><span>12/08/can-you-ethically-return-to-x/</span></a></p>\n  <a class=\"p-category\" href=\"https://social.lol/tags/twitter\">twitter</a>\n  <a class=\"u-mention\" href=\"https://brennan.day/can-you-ethically-return-to-x/\"></a>\n<a class=\"u-mention\" href=\"https://mamot.fr/tags/Twitter\"></a>\n<a class=\"u-mention\" href=\"https://nicolas-hoizey.com/links/2026/12/08/can-you-ethically-return-to-x/\"></a>",
+        "html": "“Can You Ethically Return to X?” by <a href=\"https://social.lol/@brennan\">@brennan</a>🔗 <a href=\"https://brennan.day/can-you-ethically-return-to-x/\">https://brennan.day/can-you-ethically-return-to-x/</a>No, of course.&gt; It's fairly clear when you read people announcing their returns to the platforms that they are performing apologetics—there is an effort to be made to justify the decision, and how this act isn't immoral or supporting the detestable people in charge. But it is. This is an inescapable fact. Using X legitimizes the people in charge, and the hate…<a href=\"https://mamot.fr/tags/Twitter\">#Twitter</a>⚓️ <a href=\"https://nicolas-hoizey.com/links/2026/12/08/can-you-ethically-return-to-x/\">https://nicolas-hoizey.com/links/2026/12/08/can-you-ethically-return-to-x/</a><br />  <a href=\"https://social.lol/tags/twitter\">twitter</a>",
+        "text": "“Can You Ethically Return to X?” by @brennan\n\n🔗 https://brennan.day/can-you-ethically-return-to-x/\n\nNo, of course.\n\n> It's fairly clear when you read people announcing their returns to the platforms that they are performing apologetics—there is an effort to be made to justify the decision, and how this act isn't immoral or supporting the detestable people in charge. But it is. This is an inescapable fact. Using X legitimizes the people in charge, and the hate…\n\n#Twitter\n\n⚓️ https://nicolas-hoizey.com/links/2026/12/08/can-you-ethically-return-to-x/\n  twitter"
+      },
+      "mention-of": "https://nicolas-hoizey.com/links/2026/12/08/can-you-ethically-return-to-x/",
+      "wm-property": "mention-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Lea Rosema",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/7c831ef20e2c7a93705007b56a71c1bcf4418386493fa60533221bd4419bdd32.jpg",
+        "url": "https://lea.lgbt/@lea"
+      },
+      "url": "https://mamot.fr/@nhoizey/117751983137221095#favorited-by-109966669843046109",
+      "published": "2026-12-08T18:37:31Z",
+      "published_ts": null,
+      "wm-received": "2026-12-08T18:37:31Z",
+      "wm-id": 2062243,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117751983137221095/109966669843046109",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/08/can-you-ethically-return-to-x/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.com/links/2026/12/08/can-you-ethically-return-to-x/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "jacek",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/acaaa244e4a9e2273363b6a294bbdab2cce03994aa93e87fe5b15064c726909d.jpg",
+        "url": "https://pixelfed.social/flaps015"
+      },
+      "url": "https://mamot.fr/@nhoizey/117751983137221095#favorited-by-114891269374305316",
+      "published": "2026-12-08T18:37:31Z",
+      "published_ts": null,
+      "wm-received": "2026-12-08T18:37:31Z",
+      "wm-id": 2062242,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117751983137221095/114891269374305316",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/08/can-you-ethically-return-to-x/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.com/links/2026/12/08/can-you-ethically-return-to-x/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Lea Rosema",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/7c831ef20e2c7a93705007b56a71c1bcf4418386493fa60533221bd4419bdd32.jpg",
+        "url": "https://lea.lgbt/@lea"
+      },
+      "url": "https://mamot.fr/@nhoizey/117751983137221095#reblogged-by-109966669843046109",
+      "published": "2026-12-08T18:37:32Z",
+      "published_ts": null,
+      "wm-received": "2026-12-08T18:37:32Z",
+      "wm-id": 2062244,
+      "wm-source": "https://brid.gy/repost/mastodon/@nhoizey@mamot.fr/117751983137221095/109966669843046109",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/08/can-you-ethically-return-to-x/",
+      "wm-protocol": "webmention",
+      "repost-of": "https://nicolas-hoizey.com/links/2026/12/08/can-you-ethically-return-to-x/",
+      "wm-property": "repost-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Todd Vaziri",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/fb8c7684818f6c67548eac0d5e62d454fe10b672141e37dbfb4554225b5115a4.jpg",
+        "url": "https://mastodon.social/@tvaziri"
+      },
+      "url": "https://mamot.fr/@nhoizey/117750801507704142#favorited-by-115286",
+      "published": "2026-12-08T21:43:01Z",
+      "published_ts": null,
+      "wm-received": "2026-12-08T21:43:01Z",
+      "wm-id": 2062292,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117750801507704142/115286",
       "wm-target": "https://nicolas-hoizey.com/links/2026/12/08/what-does-imax-mean/",
       "wm-protocol": "webmention",
       "like-of": "https://nicolas-hoizey.com/links/2026/12/08/what-does-imax-mean/",
