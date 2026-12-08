@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-07T23:04:33.165Z",
+  "lastFetched": "2026-12-08T17:04:25.898Z",
   "webmentions": [
     {
       "type": "entry",
@@ -198721,6 +198721,26 @@
       "wm-target": "https://nicolas-hoizey.com/links/2026/12/07/anchored-auto-layout-layout-by-relationship/",
       "wm-protocol": "webmention",
       "like-of": "https://nicolas-hoizey.com/links/2026/12/07/anchored-auto-layout-layout-by-relationship/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "0gust1",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/b66213780db91e0aa26d2ac18710e30361466a19a9e917e0f24ee67fbe6ad041.png",
+        "url": "https://merveilles.town/@0gust1"
+      },
+      "url": "https://mamot.fr/@nhoizey/117750801507704142#favorited-by-163764",
+      "published": "2026-12-08T13:21:00Z",
+      "published_ts": null,
+      "wm-received": "2026-12-08T13:21:00Z",
+      "wm-id": 2062135,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117750801507704142/163764",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/08/what-does-imax-mean/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.com/links/2026/12/08/what-does-imax-mean/",
       "wm-property": "like-of",
       "wm-private": false
     }
