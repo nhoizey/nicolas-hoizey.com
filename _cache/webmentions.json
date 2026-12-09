@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-08T23:04:08.640Z",
+  "lastFetched": "2026-12-09T17:05:17.035Z",
   "webmentions": [
     {
       "type": "entry",
@@ -198850,6 +198850,66 @@
       "wm-target": "https://nicolas-hoizey.com/links/2026/12/08/what-does-imax-mean/",
       "wm-protocol": "webmention",
       "like-of": "https://nicolas-hoizey.com/links/2026/12/08/what-does-imax-mean/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Crash Bandicoot 🍄‍🟫 100/80/30",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/f86f11c5528e059126952da3fe530c56ac318259e0eba6bf980e0acff86a6077.jpg",
+        "url": "https://social.tchncs.de/@crash_bandicoot"
+      },
+      "url": "https://mamot.fr/@nhoizey/117751983137221095#favorited-by-109245730096257317",
+      "published": "2026-12-09T11:05:51Z",
+      "published_ts": null,
+      "wm-received": "2026-12-09T11:05:51Z",
+      "wm-id": 2062587,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117751983137221095/109245730096257317",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/08/can-you-ethically-return-to-x/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.com/links/2026/12/08/can-you-ethically-return-to-x/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Björn Berkholz",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/4c9692f23fdbffc3812a2d518a9f72e439ae5c892c3e348c0ca638696c120c83.png",
+        "url": "https://troet.cafe/@Bberkholz"
+      },
+      "url": "https://mamot.fr/@nhoizey/117751983137221095#reblogged-by-113639956259459350",
+      "published": "2026-12-09T11:05:54Z",
+      "published_ts": null,
+      "wm-received": "2026-12-09T11:05:54Z",
+      "wm-id": 2062588,
+      "wm-source": "https://brid.gy/repost/mastodon/@nhoizey@mamot.fr/117751983137221095/113639956259459350",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/08/can-you-ethically-return-to-x/",
+      "wm-protocol": "webmention",
+      "repost-of": "https://nicolas-hoizey.com/links/2026/12/08/can-you-ethically-return-to-x/",
+      "wm-property": "repost-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Brennan Kenneth Brown",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/c4e104ff1118352ac0ec606a1f16d048042a352f66773c444ea8acf3b80edcbe.png",
+        "url": "https://social.lol/@brennan"
+      },
+      "url": "https://mamot.fr/@nhoizey/117751983137221095#favorited-by-115714809418993416",
+      "published": "2026-12-09T14:42:32Z",
+      "published_ts": null,
+      "wm-received": "2026-12-09T14:42:32Z",
+      "wm-id": 2062669,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117751983137221095/115714809418993416",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/08/can-you-ethically-return-to-x/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.com/links/2026/12/08/can-you-ethically-return-to-x/",
       "wm-property": "like-of",
       "wm-private": false
     }
