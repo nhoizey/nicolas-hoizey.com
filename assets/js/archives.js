@@ -1,5 +1,4 @@
-// import algoliasearch from 'algoliasearch/lite';
-import algoliasearch from 'algoliasearch/dist/algoliasearch-lite.esm.browser.js';
+import { liteClient } from 'algoliasearch/dist/lite/builds/browser.min.js';
 import instantsearch from 'instantsearch.js/es';
 import {
   clearRefinements,
@@ -43,7 +42,7 @@ const activateNavItem = (type) => {
 
 const search = instantsearch({
   indexName: process.env.ALGOLIA_INDEX_NAME,
-  searchClient: algoliasearch(
+  searchClient: liteClient(
     process.env.ALGOLIA_APP_ID,
     process.env.ALGOLIA_READ_ONLY_API_KEY
   ),
