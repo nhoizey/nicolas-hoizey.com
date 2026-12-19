@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-09T17:05:17.035Z",
+  "lastFetched": "2026-12-19T17:03:15.467Z",
   "webmentions": [
     {
       "type": "entry",
@@ -198911,6 +198911,432 @@
       "wm-protocol": "webmention",
       "like-of": "https://nicolas-hoizey.com/links/2026/12/08/can-you-ethically-return-to-x/",
       "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Adam Lein",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/ced24b4b278e498210ecbbede93e23c6b9c56e7d221494e085b0aeaa52a7b35c.jpg",
+        "url": "https://social.lein.us/@Adam"
+      },
+      "url": "https://mamot.fr/@nhoizey/117813085990759561#reblogged-by-110250903632316423",
+      "published": "2026-12-19T13:05:04Z",
+      "published_ts": null,
+      "wm-received": "2026-12-19T13:05:04Z",
+      "wm-id": 2066801,
+      "wm-source": "https://brid.gy/repost/mastodon/@nhoizey@mamot.fr/117813085990759561/110250903632316423",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-protocol": "webmention",
+      "repost-of": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-property": "repost-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Adam Lein",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/ced24b4b278e498210ecbbede93e23c6b9c56e7d221494e085b0aeaa52a7b35c.jpg",
+        "url": "https://social.lein.us/@Adam"
+      },
+      "url": "https://social.lein.us/@Adam/117813121048829638",
+      "published": "2026-12-19T13:06:02+00:00",
+      "published_ts": 1797685562,
+      "wm-received": "2026-12-19T13:41:06Z",
+      "wm-id": 2066819,
+      "wm-source": "https://brid.gy/comment/mastodon/@nhoizey@mamot.fr/117813085990759561/117813121094442197",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-protocol": "webmention",
+      "content": {
+        "content-type": "text/html",
+        "value": "<p><span class=\"h-card\"><a href=\"https://mamot.fr/@nhoizey\" class=\"u-url\">@<span>nhoizey</span></a></span> That's awesome!! Some really old ones are missing but that's ok.</p>\n  <a class=\"u-mention\" href=\"https://enshittification.peng.ly/\"></a>",
+        "html": "<a href=\"https://mamot.fr/@nhoizey\">@nhoizey</a> That's awesome!! Some really old ones are missing but that's ok.",
+        "text": "@nhoizey That's awesome!! Some really old ones are missing but that's ok."
+      },
+      "in-reply-to": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-property": "in-reply-to",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Wesley Soares",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/762afaeb91b690c585326db70736f777d7b2adfdb9aea4fdfd732aea7b500716.jpg",
+        "url": "https://metapixl.com/wesleysoares"
+      },
+      "url": "https://mamot.fr/@nhoizey/117813085990759561#favorited-by-111307429073340471",
+      "published": "2026-12-19T13:41:06Z",
+      "published_ts": null,
+      "wm-received": "2026-12-19T13:41:06Z",
+      "wm-id": 2066820,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117813085990759561/111307429073340471",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Corentin",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/cf59c8a25aeacc612eff45aa4efdfea628f918565a04b6ebbd07e6d1aa0d1eb3.png",
+        "url": "https://mamot.fr/@sodimel"
+      },
+      "url": "https://mamot.fr/@nhoizey/117813085990759561#favorited-by-334637",
+      "published": "2026-12-19T13:41:07Z",
+      "published_ts": null,
+      "wm-received": "2026-12-19T13:41:07Z",
+      "wm-id": 2066821,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117813085990759561/334637",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "mattsches",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/bbf3ca6b7e245f190bf70a4422109409ea11bc6d20a5c13b0dbf862ad9f5050b.png",
+        "url": "https://phpc.social/@mattsches"
+      },
+      "url": "https://mamot.fr/@nhoizey/117813085990759561#reblogged-by-127598",
+      "published": "2026-12-19T13:41:08Z",
+      "published_ts": null,
+      "wm-received": "2026-12-19T13:41:08Z",
+      "wm-id": 2066822,
+      "wm-source": "https://brid.gy/repost/mastodon/@nhoizey@mamot.fr/117813085990759561/127598",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-protocol": "webmention",
+      "repost-of": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-property": "repost-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Kristof Zerbe",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/ea38e1ed14c0b7c4ac39c23d6888b5df38cbf4942302607c06588686cb1d157e.png",
+        "url": "https://indieweb.social/@kiko"
+      },
+      "url": "https://mamot.fr/@nhoizey/117813085990759561#reblogged-by-109337235112626763",
+      "published": "2026-12-19T13:41:09Z",
+      "published_ts": null,
+      "wm-received": "2026-12-19T13:41:09Z",
+      "wm-id": 2066823,
+      "wm-source": "https://brid.gy/repost/mastodon/@nhoizey@mamot.fr/117813085990759561/109337235112626763",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-protocol": "webmention",
+      "repost-of": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-property": "repost-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "tigersway 🇫🇷 🇹🇭",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/ffbce4341056d060f99a73e3be84357fa95227b70021246af388713094fbb544.png",
+        "url": "https://fosstodon.org/@tigersway"
+      },
+      "url": "https://mamot.fr/@nhoizey/117813085990759561#reblogged-by-109271300232864943",
+      "published": "2026-12-19T14:15:32Z",
+      "published_ts": null,
+      "wm-received": "2026-12-19T14:15:32Z",
+      "wm-id": 2066838,
+      "wm-source": "https://brid.gy/repost/mastodon/@nhoizey@mamot.fr/117813085990759561/109271300232864943",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-protocol": "webmention",
+      "repost-of": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-property": "repost-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Dennis Koch",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/65f02625bc38eb300fc86801246d98e8e71e778418562e941b1160396a20e062.jpg",
+        "url": "https://phpc.social/@denniskoch"
+      },
+      "url": "https://mamot.fr/@nhoizey/117813085990759561#favorited-by-109672377340167547",
+      "published": "2026-12-19T14:15:32Z",
+      "published_ts": null,
+      "wm-received": "2026-12-19T14:15:32Z",
+      "wm-id": 2066837,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117813085990759561/109672377340167547",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "catraxx :antifa:",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/041230a9db8b84798b44afc95709e98c2af15dde620776fa9d69f4cf335c4eab.png",
+        "url": "https://tech.lgbt/@catraxx"
+      },
+      "url": "https://mamot.fr/@nhoizey/117813085990759561#favorited-by-110343173629577265",
+      "published": "2026-12-19T14:46:06Z",
+      "published_ts": null,
+      "wm-received": "2026-12-19T14:46:06Z",
+      "wm-id": 2066853,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117813085990759561/110343173629577265",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Zach Leatherman",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/14ce4eedb6fa8c93ac6e7e3bb2fe381ed3e096f00f61e664def82c368d89c1d7.png",
+        "url": "https://fediverse.zachleat.com/@zachleat"
+      },
+      "url": "https://mamot.fr/@nhoizey/117813085990759561#favorited-by-109286920283211014",
+      "published": "2026-12-19T14:46:06Z",
+      "published_ts": null,
+      "wm-received": "2026-12-19T14:46:06Z",
+      "wm-id": 2066852,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117813085990759561/109286920283211014",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Tyler Sticka",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/a3e8f10c9190a71c8b5813cb592445962f91252468058abbac98ecff88025553.png",
+        "url": "https://social.lol/@tylersticka"
+      },
+      "url": "https://mamot.fr/@nhoizey/117813085990759561#favorited-by-110651355078160221",
+      "published": "2026-12-19T14:46:07Z",
+      "published_ts": null,
+      "wm-received": "2026-12-19T14:46:07Z",
+      "wm-id": 2066854,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117813085990759561/110651355078160221",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Zach Leatherman",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/14ce4eedb6fa8c93ac6e7e3bb2fe381ed3e096f00f61e664def82c368d89c1d7.png",
+        "url": "https://fediverse.zachleat.com/@zachleat"
+      },
+      "url": "https://mamot.fr/@nhoizey/117813085990759561#reblogged-by-109286920283211014",
+      "published": "2026-12-19T14:46:08Z",
+      "published_ts": null,
+      "wm-received": "2026-12-19T14:46:08Z",
+      "wm-id": 2066856,
+      "wm-source": "https://brid.gy/repost/mastodon/@nhoizey@mamot.fr/117813085990759561/109286920283211014",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-protocol": "webmention",
+      "repost-of": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-property": "repost-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "catraxx :antifa:",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/041230a9db8b84798b44afc95709e98c2af15dde620776fa9d69f4cf335c4eab.png",
+        "url": "https://tech.lgbt/@catraxx"
+      },
+      "url": "https://mamot.fr/@nhoizey/117813085990759561#reblogged-by-110343173629577265",
+      "published": "2026-12-19T14:46:08Z",
+      "published_ts": null,
+      "wm-received": "2026-12-19T14:46:08Z",
+      "wm-id": 2066855,
+      "wm-source": "https://brid.gy/repost/mastodon/@nhoizey@mamot.fr/117813085990759561/110343173629577265",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-protocol": "webmention",
+      "repost-of": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-property": "repost-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Demian",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/afd27601f6b8ccf2a170a6553f58db3e813987e3d4d5a963eba56500297f5a48.png",
+        "url": "https://mastodon.online/@dgodon"
+      },
+      "url": "https://mamot.fr/@nhoizey/117813085990759561#reblogged-by-109377874892027609",
+      "published": "2026-12-19T15:21:11Z",
+      "published_ts": null,
+      "wm-received": "2026-12-19T15:21:11Z",
+      "wm-id": 2066862,
+      "wm-source": "https://brid.gy/repost/mastodon/@nhoizey@mamot.fr/117813085990759561/109377874892027609",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-protocol": "webmention",
+      "repost-of": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-property": "repost-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Nelson",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/60058566749e0789b1702a8fb4ba210ec87a294f8347020cf0a8144ee764c32f.jpg",
+        "url": "https://jawns.club/@skyfaller"
+      },
+      "url": "https://mamot.fr/@nhoizey/117813085990759561#favorited-by-121629",
+      "published": "2026-12-19T15:21:11Z",
+      "published_ts": null,
+      "wm-received": "2026-12-19T15:21:11Z",
+      "wm-id": 2066861,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117813085990759561/121629",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Patrick Grey",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/36a846e24c2e0a6456e9d88fad6705c212924bc2acdc2e89f3ca76c40dc40106.jpg",
+        "url": "https://glasgow.social/@patrick"
+      },
+      "url": "https://mamot.fr/@nhoizey/117813085990759561#favorited-by-109410311639128790",
+      "published": "2026-12-19T15:21:11Z",
+      "published_ts": null,
+      "wm-received": "2026-12-19T15:21:11Z",
+      "wm-id": 2066860,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117813085990759561/109410311639128790",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Patrick Grey",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/36a846e24c2e0a6456e9d88fad6705c212924bc2acdc2e89f3ca76c40dc40106.jpg",
+        "url": "https://glasgow.social/@patrick"
+      },
+      "url": "https://mamot.fr/@nhoizey/117813085990759561#reblogged-by-109410311639128790",
+      "published": "2026-12-19T15:21:13Z",
+      "published_ts": null,
+      "wm-received": "2026-12-19T15:21:13Z",
+      "wm-id": 2066863,
+      "wm-source": "https://brid.gy/repost/mastodon/@nhoizey@mamot.fr/117813085990759561/109410311639128790",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-protocol": "webmention",
+      "repost-of": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-property": "repost-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Rian",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/9f1b710f911e88ea8f38cfc32803a0554ed8c28c1cb2df746f3e3ba037c58639.jpg",
+        "url": "https://mastodon.social/@rianmurnen"
+      },
+      "url": "https://mamot.fr/@nhoizey/117813085990759561#reblogged-by-109362295738775109",
+      "published": "2026-12-19T15:52:14Z",
+      "published_ts": null,
+      "wm-received": "2026-12-19T15:52:14Z",
+      "wm-id": 2066873,
+      "wm-source": "https://brid.gy/repost/mastodon/@nhoizey@mamot.fr/117813085990759561/109362295738775109",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-protocol": "webmention",
+      "repost-of": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-property": "repost-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Rian",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/9f1b710f911e88ea8f38cfc32803a0554ed8c28c1cb2df746f3e3ba037c58639.jpg",
+        "url": "https://mastodon.social/@rianmurnen"
+      },
+      "url": "https://mamot.fr/@nhoizey/117813085990759561#favorited-by-109362295738775109",
+      "published": "2026-12-19T15:52:14Z",
+      "published_ts": null,
+      "wm-received": "2026-12-19T15:52:14Z",
+      "wm-id": 2066872,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117813085990759561/109362295738775109",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Poldy Bloom",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/56fc937d686fce0a143f8ac07cee7ba5297a4beff8e97bc0437e3f5653dd1522.jpg",
+        "url": "https://mstdn.social/@poldy"
+      },
+      "url": "https://mamot.fr/@nhoizey/117813085990759561#favorited-by-109310294547121951",
+      "published": "2026-12-19T16:32:27Z",
+      "published_ts": null,
+      "wm-received": "2026-12-19T16:32:27Z",
+      "wm-id": 2066876,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117813085990759561/109310294547121951",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Alex Guyot",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/850cc1eb31256ccc650725cb52ff5fa0304a1b16c1381f1ebf536fde452e5d2b.jpg",
+        "url": "https://social.unapologetic.io/@alex"
+      },
+      "url": "https://mamot.fr/@nhoizey/117813085990759561#reblogged-by-115047665207892541",
+      "published": "2026-12-19T16:54:47Z",
+      "published_ts": null,
+      "wm-received": "2026-12-19T16:54:47Z",
+      "wm-id": 2066878,
+      "wm-source": "https://brid.gy/repost/mastodon/@nhoizey@mamot.fr/117813085990759561/115047665207892541",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-protocol": "webmention",
+      "repost-of": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-property": "repost-of",
       "wm-private": false
     }
   ]
