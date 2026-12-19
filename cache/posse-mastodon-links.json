@@ -6581,5 +6581,24 @@
       "https://mamot.fr/users/nhoizey/statuses/117751983137221095"
     ],
     "lastTootTimestamp": 1796752672515
+  },
+  "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/": {
+    "id": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+    "url": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+    "lang": "en",
+    "title": "“The Enshittification Index: every time big tech made it worse, dated and sourced”",
+    "date_published": "2026-12-19T11:54:50Z",
+    "content_text": "“The Enshittification Index: every time big tech made it worse, dated and sourced”\n\n🔗 https://enshittification.peng.ly/\n\n> A dated, sourced list of the decisions that made big tech services worse for the people using them. Not a ranking, not a rant, just the receipts.\n\n#enshittification\n\n⚓️ https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+    "attachments": [
+      {
+        "url": "https://image.thum.io/get/width/1200/crop/800/noanimate/https://enshittification.peng.ly/",
+        "mime_type": "image/png",
+        "title": "Screenshot of The Enshittification Index: every time big tech made it worse, dated and sourced"
+      }
+    ],
+    "toots": [
+      "https://mamot.fr/users/nhoizey/statuses/117813085990759561"
+    ],
+    "lastTootTimestamp": 1797685028072
   }
 }
