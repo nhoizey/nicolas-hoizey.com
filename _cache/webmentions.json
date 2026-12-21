@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-20T23:04:24.462Z",
+  "lastFetched": "2026-12-21T11:03:54.004Z",
   "webmentions": [
     {
       "type": "entry",
@@ -199917,6 +199917,26 @@
       "wm-protocol": "webmention",
       "repost-of": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
       "wm-property": "repost-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Seth Falco",
+        "photo": "https://avatars.webmention.io/static.mamot.fr/9aea911291012211e81496a0183cc62b37362f6fece0382234bdcd0051aefe3d.png",
+        "url": "https://fosstodon.org/@sethi"
+      },
+      "url": "https://mamot.fr/@nhoizey/117813085990759561#favorited-by-108969808563674851",
+      "published": "2026-12-21T09:40:26Z",
+      "published_ts": null,
+      "wm-received": "2026-12-21T09:40:26Z",
+      "wm-id": 2067452,
+      "wm-source": "https://brid.gy/like/mastodon/@nhoizey@mamot.fr/117813085990759561/108969808563674851",
+      "wm-target": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-protocol": "webmention",
+      "like-of": "https://nicolas-hoizey.com/links/2026/12/19/the-enshittification-index-every-time-big-tech-made-it-worse-dated-and-sourced/",
+      "wm-property": "like-of",
       "wm-private": false
     }
   ]
